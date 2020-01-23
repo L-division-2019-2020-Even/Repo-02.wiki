@@ -1,1 +1,43 @@
-# yashasvi
+# **Problem Definition**
+## Need Statement: 
+Decoratives:Jayanti electronics is into the business of producing indoor decoratives. Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays patterns of light and colour.
+
+## **Questions and answers:**
+![](C:\Users\Dr.RUDRAMUNI\Pictures\Screenshots)
+
+## **1.2 Basic survey and requirements:**
+i)Weight of the model: Light weight and portable.
+ii) No. of operations: user defined.
+iii) Cost: It should be available for low cost.
+iv)Materials to be used: materials used to build must be non-toxic and light weight.
+
+## **1.3 Client’s Objectives**:
+i) The model should be semi-automatic.
+ii) The model should be portable.
+iii) The model should be user friendly.
+iv) The model works on touch sensors.
+
+## **Problem definition version 1.1 :**
+Design of semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface.
+
+## **1.4 Identify Constraints:**
+i) material should be non-toxic and durable.
+ii) Model should be portable.
+iii) Cost effective.
+iv) small size and should weigh less than 800g. 
+
+
+## **Problem definition version 1.2 :**
+Design of semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface and materials used should be non-toxic and durable.
+
+
+## **1.5 establish functions:**
+i) Blooming of flowers.
+ii) lighting of LED.
+iii) User interface.
+iv) Rotating the flower.
+
+
+## **Problem definition version 1.3 :**
+Design of semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface and materials used should be non-toxic and durable. The device should glow and should detect the gestures which should look  attractive.  
+
