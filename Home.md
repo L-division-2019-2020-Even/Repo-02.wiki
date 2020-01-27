@@ -21,10 +21,10 @@ iv) The model works on touch sensors.
 Design of semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface.
 
 ## **1.4 Identify Constraints:**
-i) material used for the device should be non-toxic and durable.
-ii) Model should be portable.
-iii) Cost effective.
-iv) small size and should weigh less than 1 kg. 
+i) The material used for the device should be non-toxic and durable.
+ii) The Model should be portable.
+iii) It should be Cost effective.
+iv) It should have small size and should weigh less than 1 kg. 
 
 
 ## **Problem definition version 1.2 :**
@@ -32,10 +32,10 @@ Design of semi-automatic, portable, light weight, cost-effective and user-decora
 
 
 ## **1.5 establish functions:**
-i) Wireless.
+i) It should be Wireless.
 ii) Automation.
-iii) User interface.
-iv) lighting of LED.
+iii) It should have User interface.
+iv) It should have lighting of LED.
 
 ## **Problem definition version 1.3 :**
 Design of semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface and materials used should be non-toxic and durable. The device should glow and should detect the gestures which should look  attractive.  
