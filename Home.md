@@ -3,6 +3,7 @@
 Decoratives : Elex-zone  electronics is into the business of producing indoor decoratives. Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays patterns of light and color.
 
 ## **Questions and answers:**
+![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/piccccc.png)
 ![](C:\Users\Dr.RUDRAMUNI\Pictures\Screenshots)
 
 ## **1.2 Basic survey and requirements:**
