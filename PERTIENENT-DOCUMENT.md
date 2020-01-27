@@ -25,6 +25,7 @@ where can you use the decorative?
 
 ## What are the existing solutions to the problem?
 1. LED CUBE 
+
 https://www.youtube.com/watch?v=-jpL6jEuulk&feature=emb_title
 The cube has 64 green LEDs which make up it's 4 layers(positives) and 16 columns(negatives). These are all wired to a Arduino Uno.
 2.ArduinoFlake
