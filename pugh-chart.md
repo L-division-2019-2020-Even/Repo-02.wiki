@@ -20,7 +20,7 @@ Total| -5 | 20 | -7  | Datum |
 
 ## 2.6.3 Justification
 Concepts|Objectives|Score Given|Justification
----------|----------|----------|---------------
+---------|----------|-------|---------------
 Concept 1|           |          |          |
 | |Portability|-|It is very delicate and may get damaged.|
 | |User friendly|0|It is simple to use.|
@@ -37,5 +37,7 @@ Concept 3|           |            |           |
 | |Semi-automatic|It depends on user input.|
 | |User interface|+|
 Concept 4|          |          |          |
-| |Portability|It is fixed, hence, not portable.|
-| |User friendly| 
+| |Portability| |It is fixed, hence, not portable.|
+| |User friendly|  |It is simple to use.|
+| |Semi-automatic| |It depends on user input.|
+| |User interface| |
