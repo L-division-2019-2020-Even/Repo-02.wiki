@@ -14,6 +14,6 @@ Portability|  |  |  |  |
 User Friendly|  |  |  |  |
 Semi-automatic|  |  |  |  |  |
 User-interface|  |  |  |  |
-+ Score|  |  |  |  |
-- Score|  |  |  |  |
+(+) Score|  |  |  |  |
+(-) Score|  |  |  |  |
 Total|  |  |  |  |
