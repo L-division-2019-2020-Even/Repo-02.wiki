@@ -16,7 +16,7 @@ iv)Materials to be used: materials used to build must be non-toxic and light wei
 i) The model should be semi-automatic.
 ii) The model should be portable.
 iii) The model should be user friendly.
-iv) The model works on sensors.
+iv) The model works on user-interface.
 
 ## **Problem definition version 1.1 :**
 Design a semi-automatic, portable, light weight, cost-effective and user-decorative model that works on user interface. 
