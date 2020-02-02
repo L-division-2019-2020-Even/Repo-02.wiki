@@ -10,10 +10,10 @@ sl no|objective|Weightage
 ## 2.6.2
 Objectives|Concept 1|Concept 2|Concept 3|Concept 4
 ----------|---------|---------|---------|----------
-Portability|  |  |  |  |
-User Friendly|  |  |  |  |
-Semi-automatic|  |  |  |  |  |
-User-interface|  |  |  |  |
-(+) Score|  |  |  |  |
-(-) Score|  |  |  |  |
-Total|  |  |  |  |
+Portability| + | + | -- | Datum |
+User Friendly| 0 | + | + |  Datum|
+Semi-automatic| 0 | 0 | 0 | Datum |
+User-interface| + | ++ | + | Datum |
+(+) Score| 11 | 20 | 9 | Datum |
+(-) Score| 0 | 0 | 16 | Datum |
+Total| 11 | 20 | -7  | Datum |
