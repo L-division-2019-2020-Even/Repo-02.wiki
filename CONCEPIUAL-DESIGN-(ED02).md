@@ -1,3 +1,9 @@
+1. FUNCTION TREE
+2.FUNCTIONS CLUSTERING 
+3.MORPH CHART
+
+
+
 # 2.6 Concept selection
 ## 2.6.1 Weightage to Objective
 sl no|objective|Weightage
