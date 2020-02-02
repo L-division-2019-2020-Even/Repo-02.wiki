@@ -7,13 +7,35 @@ sl no|objective|Weightage
 3|Semi-automatic|4|
 4|User-interface|3|
 
-## 2.6.2
+## 2.6.2 Pugh Chart
 Objectives|Concept 1|Concept 2|Concept 3|Concept 4
 ----------|---------|---------|---------|----------
-Portability| + | + | -- | Datum |
+Portability| - | + | -- | Datum |
 User Friendly| 0 | + | + |  Datum|
 Semi-automatic| 0 | 0 | 0 | Datum |
 User-interface| + | ++ | + | Datum |
-(+) Score| 11 | 20 | 9 | Datum |
-(-) Score| 0 | 0 | 16 | Datum |
-Total| 11 | 20 | -7  | Datum |
+(+) Score| 3 | 20 | 9 | Datum |
+(-) Score| 8 | 0 | 16 | Datum |
+Total| -5 | 20 | -7  | Datum |
+
+## 2.6.3 Justification
+Concepts|Objectives|Score Given|Justification
+---------|----------|----------|---------------
+Concept 1|           |          |          |
+         |Portability|-|It is very delicate and may get damaged.|
+         |User friendly|0|It is simple to use.|
+         |Semi-automatic|0|It depends on user input.|
+         |User interface|+|
+Concept 2|          |          |          |
+         |Portability|+|It is structurally strong.|
+         |User friendly|+|It is simple to use and work with.|
+         |Semi-automatic|0|It depends on user input.|
+         |User interface|++|
+Concept 3|           |            |           |
+         |Portability|--|It is difficult to transport because of small indivisual parts.|
+         |User friendly|It is simple and uncomplicated to use.|
+         |Semi-automatic|It depends on user input.|
+         |User interface|+|
+Concept 4|          |          |          |
+         |Portability|It is fixed, hence, not portable.|
+         |User friendly| 
