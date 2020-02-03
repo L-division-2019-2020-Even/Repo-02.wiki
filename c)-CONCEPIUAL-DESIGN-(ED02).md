@@ -55,8 +55,8 @@ Concept 2|          |          |          |
 | |User interface|++|
 Concept 3|           |            |           |
 | |Portability|--|It is difficult to transport because of small indivisual parts.|
-| |User friendly|It is simple and uncomplicated to use.|
-| |Semi-automatic|It depends on user input.|
+| |User friendly||It is simple and uncomplicated to use.|
+| |Semi-automatic||It depends on user input.|
 | |User interface|+|
 Concept 4|          |          |          |
 | |Portability| |It is fixed, hence, not portable.|
