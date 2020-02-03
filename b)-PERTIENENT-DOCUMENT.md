@@ -5,14 +5,17 @@ Decorative : ELEXZONE electronics is into the business of producing indoor decor
 ## INTRODUCTION :
 ## What is a decorative?
  It is a attire serving to make it  look more attractive or  ornamental.
-## Why there is a need of decorative?
-- Decoration purpose 
-- To look attractive 
-what is the purpose of decorative?
+
+## ## what is the purpose of a decorative model?
+
 decorative is needed to decorative the surrounding or to make the surrounding look attractive and to seek people's attention 
-where can you use the decorative?
+
+## where can you use the decorative?
+
 - for domestic purpose 
+
 - In shopping malls for decoration 
+
 - decoration at functions or events.
 
 
@@ -48,6 +51,7 @@ https://www.youtube.com/watch?v=4V6ATqfs6JM&feature=emb_title
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/imagesAHORW7EA.jpg)
 Soon is Halloween, so let us create a scary project while coding and DIY (tinkering a bit…). The tutorial is made for people who don’t have a 3D-Printer, we will use a 21 cm plastic Skull for 13€ bought on Amazon, 3 ARDUINO NANO’s and two 8 mm WHITE LEDs to realize this project
 https://youtu.be/_oakvquDqH0
+
 ## websites related to the projects:
 •	mechatronics.com
 
