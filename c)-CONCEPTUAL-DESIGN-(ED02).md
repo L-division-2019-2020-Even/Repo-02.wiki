@@ -47,17 +47,17 @@ Concept 1|           |          |          |
 | |Portability|-|It is very delicate and may get damaged.|
 | |User friendly|0|It is simple to use.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|+|
+| |User interface|+|It can be operated through mobile application|
 Concept 2|          |          |          |
 | |Portability|+|It is structurally strong.|
 | |User friendly|+|It is simple to use and work with.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|++|
+| |User interface|++||
 Concept 3|           |            |           |
-| |Portability|--|It is difficult to transport because of small indivisual parts.|
-| |User friendly||It is simple and uncomplicated to use.|
-| |Semi-automatic||It depends on user input.|
-| |User interface|+|
+| |Portability|--|It is difficult to transport because of small individual parts.|
+| |User friendly|+|It is simple and uncomplicated to use.|
+| |Semi-automatic|0|It depends on user input.|
+| |User interface|+| |
 Concept 4|          |          |          |
 | |Portability| |It is fixed, hence, not portable.|
 | |User friendly|  |It is simple to use.|
