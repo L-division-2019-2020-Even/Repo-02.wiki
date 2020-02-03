@@ -44,6 +44,8 @@ The digits are expressed by colors and most correspond to the colors used in ele
 https://www.youtube.com/watch?v=4V6ATqfs6JM&feature=emb_title
 
 4. Halloween Project with Skull, Arduino, Blinking LEDs and Scrolling Eyes
+
+![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/imagesAHORW7EA.jpg)
 Soon is Halloween, so let us create a scary project while coding and DIY (tinkering a bit…). The tutorial is made for people who don’t have a 3D-Printer, we will use a 21 cm plastic Skull for 13€ bought on Amazon, 3 ARDUINO NANO’s and two 8 mm WHITE LEDs to realize this project
 https://youtu.be/_oakvquDqH0
 ## websites related to the projects:
