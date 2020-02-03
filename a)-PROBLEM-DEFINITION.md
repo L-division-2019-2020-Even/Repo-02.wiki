@@ -34,7 +34,7 @@ ii) The Model should be portable.
 
 iii) It should cost less than Rs.3000.
 
-iv) It should should weigh less than 1 kg. 
+iv) It should weigh less than 1 kg. 
 
 
 ## **Problem definition version 1.2 :**
