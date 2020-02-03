@@ -47,22 +47,22 @@ Concept 1|           |          |          |
 | |Portability|-|It is very delicate and may get damaged.|
 | |User friendly|0|It is simple to use.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|+|It can be operated through mobile application|
+| |User interface|+|It is operated through mobile application|
 Concept 2|          |          |          |
 | |Portability|+|It is structurally strong.|
 | |User friendly|+|It is simple to use and work with.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|++||
+| |User interface|++|It is controlled through mobile app,touch sensor and remote controller|
 Concept 3|           |            |           |
 | |Portability|--|It is difficult to transport because of small individual parts.|
 | |User friendly|+|It is simple and uncomplicated to use.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|+| |
+| |User interface|+|Through keyboard input|
 Concept 4|          |          |          |
-| |Portability| |It is fixed, hence, not portable.|
-| |User friendly|  |It is simple to use.|
-| |Semi-automatic| |It depends on user input.|
-| |User interface| |
+| |Portability|Datum |It is fixed, hence, not portable.|
+| |User friendly| Datum |It is simple to use.|
+| |Semi-automatic| Datum |It depends on user input.|
+| |User interface| Datum |Through touch sensor |
 
 ## SELECTED CONCEPT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200202_234221.jpg)
