@@ -57,12 +57,12 @@ Concept 3|           |            |           |
 | |Portability|--|It is difficult to transport because of small individual parts.|
 | |User friendly|+|It is simple and uncomplicated to use.|
 | |Semi-automatic|0|It depends on user input.|
-| |User interface|+|Through keyboard input|
+| |User interface|+|Through mobile application|
 Concept 4|          |          |          |
 | |Portability|Datum |It is fixed, hence, not portable.|
 | |User friendly| Datum |It is simple to use.|
 | |Semi-automatic| Datum |It depends on user input.|
-| |User interface| Datum |Through touch sensor |
+| |User interface| Datum |Through keyboard input|
 
 ## SELECTED CONCEPT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200202_234221.jpg)
