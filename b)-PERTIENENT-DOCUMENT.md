@@ -50,7 +50,9 @@ Soon is Halloween, so let us create a scary project while coding and DIY (tinker
 https://youtu.be/_oakvquDqH0
 ## websites related to the projects:
 •	mechatronics.com
+
 •	engineersgarage.com
+
 •	forums.adafruit.com
 
 •	forum.arduino.cc
