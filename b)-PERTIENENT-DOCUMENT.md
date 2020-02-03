@@ -33,11 +33,13 @@ The cube has 64 green LEDs which make up it's 4 layers(positives) and 16 columns
 
 A freeform interactive snowflake animated by Arduino Nano. Using 17 independent PWM channels and touch sensor it can create awesome effects!
 https://www.youtube.com/watch?v=pzM88dSuEdE&feature=emb_title.
+
 3. Arduino Chromatic Clock
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/6.jpg)
 This watch uses a module RTC  DS3231  of high stability and accuracy, and a moisture module DTH22 . Includes a LDR light sensor to adjust the brightness of the LEDs WS2812 responsible for the 'digits'.
 The digits are expressed by colors and most correspond to the colors used in electronics to indicate the values except 0, which goes from black to weak white, so that it can see in the dark, and 8 passes from gray to cyan because gray is not possible.
 https://www.youtube.com/watch?v=4V6ATqfs6JM&feature=emb_title
+
 4. Halloween Project with Skull, Arduino, Blinking LEDs and Scrolling Eyes
 Soon is Halloween, so let us create a scary project while coding and DIY (tinkering a bit…). The tutorial is made for people who don’t have a 3D-Printer, we will use a 21 cm plastic Skull for 13€ bought on Amazon, 3 ARDUINO NANO’s and two 8 mm WHITE LEDs to realize this project
 https://youtu.be/_oakvquDqH0
