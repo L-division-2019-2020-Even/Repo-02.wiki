@@ -2,6 +2,11 @@
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(5).png?raw=true)
 2.FUNCTIONS CLUSTERING 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(7).png?raw=true)
+# subsystems identified
+-i) user interface 
+-ii) lighting 
+-iii) movement 
+-iv) indication 
 3.MORPH CHART
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(6).png)
 4. CONCEPT GENERATION
