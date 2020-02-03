@@ -3,13 +3,13 @@
 3.MORPH CHART
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(6).png)
 4. CONCEPT GENERATION
--CONCEPT NO 1
+## -CONCEPT NO 1
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200202_235704.jpg)
--CONCEPT NO 2
+## -CONCEPT NO 2
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200202_234221.jpg?raw=true)
--Concept NO 3
+## -Concept NO 3
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200203_000629.jpg?raw=true)
--Concept NO 4
+## -Concept NO 4
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/IMG_20200202_235859.jpg?raw=true)
 
 # 2.6 Concept selection
@@ -55,3 +55,5 @@ Concept 4|          |          |          |
 | |User friendly|  |It is simple to use.|
 | |Semi-automatic| |It depends on user input.|
 | |User interface| |
+
+## SELECTED CONCEPT:
