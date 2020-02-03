@@ -52,16 +52,27 @@ https://youtu.be/_oakvquDqH0
 •	mechatronics.com
 •	engineersgarage.com
 •	forums.adafruit.com
+
 •	forum.arduino.cc
+
 •	YouTube
+
 •	patents.google.com
+
 •	sanfoundry.com
+
 •	Wikipedia
+
 •	liquidpackagingsolution.com
+
 •	instructables.com
+
 •	mechatronics.com
+
 •	engineersgarage.com
+
 •	forums.adafruit.com
+
 •	forum.arduino.cc
 
 
