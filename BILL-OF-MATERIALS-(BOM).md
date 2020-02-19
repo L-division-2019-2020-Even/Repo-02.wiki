@@ -12,6 +12,8 @@
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(7).png)
 
+### BILL OF MATERIALS(BOM)
+
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Petals|Brass wire|-|1|Cutting and bending|
