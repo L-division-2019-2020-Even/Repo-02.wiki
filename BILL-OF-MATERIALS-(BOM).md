@@ -48,3 +48,6 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Micro controller|Arduino mega|AT2560|1|-|
 2|LED|-|-|1|-|
+
+### CIRCUIT DIAGRAM 
+
