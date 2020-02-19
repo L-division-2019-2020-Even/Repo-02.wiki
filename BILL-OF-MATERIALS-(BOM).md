@@ -1,5 +1,7 @@
 ### 3D model of the SubSystem
 
+![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Capture.PNG)
+
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Petals|Brass wire|-|1|Cutting and bending|
