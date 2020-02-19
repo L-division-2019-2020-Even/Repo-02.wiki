@@ -8,11 +8,17 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 6|Micro controller|Arduino mega|AT2560|1|-|
 7|Touch sensor|-|TTP223|1|-|
 
-###User Interface
+### User Interface
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Micro controller|Arduino mega|AT2560|1|-|
 2|Touch sensor|-|TTP223|1|-|
+
+### Lighting
+Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
+------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
+1|LED's|-|White SMD 1206 LED & WS2812 5050 Neopixel|30+7|-|
+2|Micro controller|Arduino mega|AT2560|1|-|
 
 ### Movement
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
