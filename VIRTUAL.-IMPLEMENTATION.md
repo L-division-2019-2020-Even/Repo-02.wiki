@@ -58,10 +58,10 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 
 ## ## ### FLOW CHART/ SIMULINK MODEL
 
-
+1. MOVEMENT
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Untitled%20Diagram%20(1).jpg)
 
-
+2.
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Untitled%20Diagram%20(2).jpg)
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/XGGG.jpg)
