@@ -1,4 +1,4 @@
-### 3D model of the SubSystem
+### ### 3D model of the SubSystem
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Capture.PNG)
 
@@ -12,7 +12,7 @@
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(7).png)
 
-### BILL OF MATERIALS(BOM)
+### ### BILL OF MATERIALS(BOM)
 
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
@@ -24,13 +24,13 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 6|Micro controller|Arduino mega|AT2560|1|-|
 7|Touch sensor|-|TTP223|1|-|
 
-### User Interface
+### ### User Interface
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Micro controller|Arduino mega|AT2560|1|-|
 2|Touch sensor|-|TTP223|1|-|
 
-### Lighting
+### ### Lighting
 Sl.no.|Part Name|Materials with which the part is made of|Specification of the part|Quantity required|Fabrication process if required|
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|LED's|-|White SMD 1206 LED & WS2812 5050 Neopixel|30+7|-|
@@ -56,7 +56,8 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(7).png)
 
 
-### FLOW CHART/ SIMULINK MODEL
+## ## ### FLOW CHART/ SIMULINK MODEL
+
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Untitled%20Diagram%20(1).jpg)
 
