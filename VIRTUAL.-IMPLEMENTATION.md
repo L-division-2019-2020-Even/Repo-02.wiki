@@ -18,7 +18,7 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 ------|---------|----------------------------------------|-------------------------|-----------------|------------------------------|
 1|Petals|Polyster|-|1|Cutting and bending|
 2|Stem|Brass tube|-|1|Cutting and bending|
-3|Housing of motors|-|Foam sheet|1|-|Cutting|
+3|Housing of motors|-|Pvc|1|-|Cutting|
 4|Micro servo motor|-|SG90 Micro-servo|1|-|
 5|Micro controller|Arduino uno|AT2560|1|-|
 6|Touch sensor|-|TTP223|1|-|
