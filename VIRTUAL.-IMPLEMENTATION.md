@@ -59,7 +59,7 @@ Sl.no.|Part Name|Materials with which the part is made of|Specification of the p
 
 ## ## ### FLOW CHART/ SIMULINK MODEL
 
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/111.png)
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/222222222.jpg)
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/33333.png)
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/444444444444444444444444444444444.png)
+1. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/111.png)
+2. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/222222222.jpg)
+3. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/33333.png)
+4. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/444444444444444444444444444444444.png)
