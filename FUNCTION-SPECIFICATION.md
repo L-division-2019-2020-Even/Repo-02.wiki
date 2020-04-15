@@ -1,0 +1,8 @@
+###  Function Specifications
+
+Sl.no|FUNCTION|FUNCTION SPECIFICATION
+------|-------------|-----------------------
+1|User Interface|Sense touch, react within 1sec and initiate blooming of the flower and glowing of lights.
+2|Lighting|The neo-pixels glow with 3 colours with a frequency of 2secs when the touch is sensed.
+3|Movement|The petals display a full bloom in 9 seconds after sensing the touch. Similarly, the closing process also takes 9 secs after sensing the touch.
+4|Indication|The LED at the base turns ON when the flower attains full bloom and turns OFF when the flower is closed.
