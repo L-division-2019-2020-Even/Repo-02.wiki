@@ -10,6 +10,8 @@
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(6).png)
 
+![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(24).png)
+
 # ## 3D MODEL OF ASSEMBLY BODY
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Capture%20final.PNG)
 
