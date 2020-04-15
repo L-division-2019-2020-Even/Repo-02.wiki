@@ -243,17 +243,29 @@ void prepareCrossFade(byte red, byte green, byte blue, unsigned int duration)
   newRGB[BLUE] = blue;
 
   Serial.print(newRGB[RED]);
+
   Serial.print(" ");
+
   Serial.print(newRGB[GREEN]);
+
   Serial.print(" ");
+
   Serial.print(newRGB[BLUE]);
+
   Serial.print(" (");
+
   Serial.print(changeRGB[RED]);
+
   Serial.print(" ");
+
   Serial.print(changeRGB[GREEN]);
+
   Serial.print(" ");
+
   Serial.print(changeRGB[BLUE]);
+
   Serial.println(")");
+
 }
 
 boolean crossFade()
