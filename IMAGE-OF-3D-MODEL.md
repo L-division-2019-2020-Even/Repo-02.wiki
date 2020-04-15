@@ -11,26 +11,6 @@
 ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(6).png)
 
 
-
-### CIRCUIT DIAGRAM 
-
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/explo.png?raw=true)
-![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(6)%5B1085%5D.png)
-
-
-
-
-
-## ## ### FLOW CHART/ SIMULINK MODEL
-
-1. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/111.png)
-
-2. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/222222222.jpg)
-
-3. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/33333.png)
-
-4. ![](https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/444444444444444444444444444444444.png)
-
 ## Function Specifications
 
 Sl.no|FUNCTION|FUNCTION SPECIFICATION
