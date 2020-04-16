@@ -1,5 +1,3 @@
-# CODE FILE:
-
 # CODE
 #include <Adafruit_NeoPixel.h>
 #include <Adafruit_TiCoServo.h>
@@ -49,10 +47,13 @@ void setup() {
   servo.attach(SERVO_PIN, SERVO_CLOSED, SERVO_OPEN);
 
   pinMode(TOUCH_SENSOR_PIN, INPUT);
-  attachInterrupt(digitalPinToInterrupt(TOUCH_SENSOR_PIN), _touchISR, RISING);
+  
+attachInterrupt(digitalPinToInterrupt(TOUCH_SENSOR_PIN), _touchISR, RISING);
 
-  randomSeed(analogRead(A7));
-  SoftPWMBegin();
+  
+randomSeed(analogRead(A7));
+  
+SoftPWMBegin();
 
   pixelsUnifiedColor(pixels.Color(0, 0, 0));
   //pixelsUnifiedColor(pixels.Color(255, 70, 0));
