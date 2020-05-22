@@ -1,5 +1,7 @@
 ""simulation video"":https://github.com/L-division-2019-2020-Even/Repo-02/blob/master/simulation%20vd.mp4
-select on the above "simulation video" to view the video of the simulation
+*select on the above "simulation video" to view the video of the simulation
+then a page opens..
+there select the "view raw" to load the video
 
 !https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-02/e63c39f919f259410f67e32901850baac68d9f59/simulation1.jpg!
 
